@@ -1,0 +1,38 @@
+{
+  "DfzFjE_IBJv": {
+    "source_row": 105,
+    "reason": "The post shows a ball.",
+    "codes": {
+      "Visual Gender": ["Unknown", "None"],
+      "Promotional Gender": ["Unknown", "None"]
+    }
+  },
+  "Db52q3ex_BI": {
+    "source_row": 147,
+    "reason": "The post shows a shoe only.",
+    "codes": {
+      "Promotional Gender": ["Unknown", "None"]
+    }
+  },
+  "DbIFC7TlDkQ": {
+    "source_row": 157,
+    "reason": "The post shows a shoe only.",
+    "codes": {
+      "Promotional Gender": ["Unknown", "None"]
+    }
+  },
+  "DapQwFOFNFw": {
+    "source_row": 170,
+    "reason": "The post features Haaland’s book.",
+    "codes": {
+      "Promotional Gender": ["Unknown", "Male"]
+    }
+  },
+  "DaMGs_8t6M5": {
+    "source_row": 188,
+    "reason": "The post highlights Travis Scott.",
+    "codes": {
+      "Promotional Gender": ["Unknown", "Male"]
+    }
+  }
+}

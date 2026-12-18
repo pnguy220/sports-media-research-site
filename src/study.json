@@ -1,0 +1,131 @@
+{
+  "basketball": {
+    "total": 96,
+    "visual": {
+      "Male": 26,
+      "Mixed": 8,
+      "None": 29,
+      "Female": 33
+    },
+    "promotional": {
+      "Male": 37,
+      "None": 11,
+      "Mixed": 5,
+      "Female": 43
+    },
+    "content": {
+      "Signature Product": 50,
+      "General Product": 4,
+      "Brand Campaign": 10,
+      "Athlete Lifestyle": 10,
+      "Athletic Performance": 22
+    },
+    "athlete_quiz": {
+      "leaders": [
+        [
+          "Caitlin Clark",
+          11
+        ],
+        [
+          "Ja Morant",
+          9
+        ],
+        [
+          "Sabrina Ionescu",
+          9
+        ],
+        [
+          "A'ja Wilson",
+          8
+        ],
+        [
+          "Devin Booker",
+          8
+        ]
+      ],
+      "choices": [
+        "A'ja Wilson",
+        "AJ Dybantsa",
+        "Caitlin Clark",
+        "Devin Booker",
+        "Diana Taurasi",
+        "Ja Morant",
+        "Jalen Brunson",
+        "JuJu Watkins",
+        "Kevin Durant",
+        "Kobe Bryant",
+        "Sabrina Ionescu",
+        "Victor Wembanyama"
+      ],
+      "most_liked": {
+        "name": "Kevin Durant",
+        "likes": 2783743
+      }
+    }
+  },
+  "soccer": {
+    "total": 101,
+    "visual": {
+      "Female": 19,
+      "Male": 43,
+      "Mixed": 21,
+      "None": 18
+    },
+    "promotional": {
+      "Female": 18,
+      "Male": 46,
+      "Mixed": 23,
+      "None": 14
+    },
+    "content": {
+      "Athlete Lifestyle": 9,
+      "Signature Product": 36,
+      "Athletic Performance": 33,
+      "Brand Campaign": 3,
+      "General Product": 18,
+      "Other": 2
+    },
+    "athlete_quiz": {
+      "leaders": [
+        [
+          "Cristiano Ronaldo",
+          9
+        ],
+        [
+          "Kylian Mbapp\u00e9",
+          7
+        ],
+        [
+          "Erling Braut Haaland",
+          6
+        ],
+        [
+          "Lauren James",
+          6
+        ],
+        [
+          "Vin\u00edcius Jr.",
+          6
+        ]
+      ],
+      "choices": [
+        "Alexia Putellas",
+        "Alyssa Thompson",
+        "Cristiano Ronaldo",
+        "D\u00e9sir\u00e9 Dou\u00e9",
+        "Erling Braut Haaland",
+        "Kylian Mbapp\u00e9",
+        "Lauren James",
+        "Naomi Girma",
+        "Patri Guijarro",
+        "Salma Paralluelo",
+        "Sophia Wilson",
+        "Vin\u00edcius Jr."
+      ],
+      "most_liked": {
+        "name": "Cristiano Ronaldo",
+        "likes": 11200000
+      }
+    }
+  }
+}

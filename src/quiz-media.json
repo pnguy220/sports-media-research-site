@@ -1,0 +1,55 @@
+{
+  "openingPost": {
+    "src": "/images/opening-post.png",
+    "alt": "A blue Nike sneaker above an angled wooden board and a basketball.",
+    "width": 636,
+    "height": 836,
+    "url": "https://www.instagram.com/p/Df2M9sqFrLZ/?img_index=4",
+    "explanation": "The visual code is None because no person appears in the image. The promotional code is Male because the shoe promotes a male athlete."
+  },
+  "athletePhotos": {},
+  "contentExamples": {
+    "DVv5rcxFK6e": {
+      "src": "/images/examples/bball-campaign-14-slide4.png",
+      "title": "CHBL Elites",
+      "alt": "Players in CHBL Elites shirts gather in a team huddle in a gym.",
+      "url": "https://www.instagram.com/p/DVv5rcxFK6e/?img_index=4"
+    },
+    "DehH3fliBU2": {
+      "src": "/images/examples/soccer-campaign-row124-slide3.png",
+      "title": "Chivas third-kit campaign",
+      "alt": "Two people in wide-brimmed hats model Chivas kit designs against a tan wall.",
+      "url": "https://www.instagram.com/p/DehH3fliBU2/?img_index=3"
+    },
+    "DW9DVY7jgCG": {
+      "src": "/images/examples/bball-lifestyle-row20-slide3.png",
+      "title": "Sabrina Ionescu in China",
+      "alt": "Slide 3 from Nike Basketball’s post about Sabrina Ionescu’s return to China.",
+      "url": "https://www.instagram.com/p/DW9DVY7jgCG/?img_index=3"
+    },
+    "Dcd4BSmCNXM": {
+      "src": "/images/examples/soccer-lifestyle-row142-slide6.png",
+      "title": "Merc Tour in Munich",
+      "alt": "Slide 6 from Nike Soccer’s post about the Merc Tour in Munich.",
+      "url": "https://www.instagram.com/p/Dcd4BSmCNXM/?img_index=6"
+    },
+    "DX1r5VVDoO5": {
+      "src": "/images/examples/basketball-signature-row26-slide3.png",
+      "alt": "A pair of bright pink Nike basketball shoes.",
+      "url": "https://www.instagram.com/p/DX1r5VVDoO5/?img_index=3"
+    },
+    "DdkUGiXmPoc": {
+      "src": "/images/examples/soccer-signature-row132-slide2.png",
+      "alt": "A turquoise Nike soccer boot against a cloud of reddish dust.",
+      "url": "https://www.instagram.com/p/DdkUGiXmPoc/?img_index=2"
+    },
+    "DbPiK9FuW4u": {
+      "src": "/images/examples/bball-athleticperformance-row53.png",
+      "alt": "Jonquel Jones raises the WNBA All-Star MVP trophy."
+    },
+    "DbBGpdRtGyd": {
+      "src": "/images/examples/soccer-athleticperformance-row160.png",
+      "alt": "Kylian Mbappé holds a gold Nike soccer boot beside his face."
+    }
+  }
+}
