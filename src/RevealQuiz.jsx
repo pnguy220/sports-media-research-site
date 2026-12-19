@@ -83,7 +83,7 @@ export default function RevealQuiz({ fields, feedback, onReveal, children }) {
         );
       })}
       <div className="quiz-actions">
-        <button className="reveal-button" type="submit">Reveal answer</button>
+        <button className="reveal-button" type="submit">Submit answer</button>
         <button className="skip-button" type="button" onClick={() => reveal(null)}>Skip to results</button>
       </div>
     </form>
