@@ -411,6 +411,7 @@ function App() {
         <section id="overview" className="hero" aria-labelledby="study-title">
           <p className="eyebrow">Instagram study / 2026</p>
           <h1 id="study-title">Gender Representation in Nike Basketball and Soccer</h1>
+          <p className="byline">By Phuong Nguyen and Brenna Terhorst</p>
           <p className="sample-line">
             <strong>{sampleSize} Instagram posts</strong>
             <span data-sport="basketball"><i className="sport-dot" aria-hidden="true" />{basketball.total} Basketball</span>
